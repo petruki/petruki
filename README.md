@@ -5,8 +5,6 @@ Find below a list of projects that I have been working on.
 | ---- | ----------- | ------ |
 | [Switcher API](https://github.com/switcherapi) (org) | Open source Feature Flag Management that is aimed to be simple and developer-friendly. | Active |
 | [Trackerforce](https://github.com/trackerforce) (org) | Trackerforce is a platform focused on delivering Process Flow Assisted by Real-Time Decision Making | Maintenance |
-| [Deno Module: Skimming](https://github.com/petruki/skimming) | Web scraping module for Deno | Maintenance |
-| [Deno Module: Validator4Oak](https://github.com/petruki/validator4oak) | Middleware for Oak framework to validate and sanitize requests | Maintenance |
 | [dotPathQL](https://github.com/trackerforce/dot-path-ql?tab=readme-ov-file) | Java library for dynamically filtering and extracting properties from complex objects using dot-notation paths | Maintenance |
 
 # Contributing to
@@ -23,6 +21,8 @@ Here are some other old repositories that I thought it would be nice to share. T
 
 | Name | Description |
 | ---- | ----------- |
+| (Archived) [Deno Module: Skimming](https://github.com/petruki/skimming) | Web scraping module for Deno |
+| (Archived) [Deno Module: Validator4Oak](https://github.com/petruki/validator4oak) | Middleware for Oak framework to validate and sanitize requests |
 | [Dijkstra Algorithm](https://github.com/petruki/dijkstra-algorithm) | Dijsktra Algorithm Sandbox |
 | [Page Replacement Algorithms](https://github.com/petruki/page-replacement-algorithm) | Page Replacement Algorithms Sandbox |
 | [JCPU Simulator](https://github.com/petruki/jcpu-simulator) | Java CPU Simulator terminal Sandbox - simulates multithreaded CPU |
